@@ -13,6 +13,26 @@ official go-hmos release or prebuilt binary for this snapshot. This remains an
 experimental OpenHarmony port, with no claim of commercial HarmonyOS NEXT device
 compatibility.
 
+## Go 1.27.5 versioned command
+
+The new, independently named **`go1.27.5-hmos`** launcher is pinned to source
+[`5e65ea84d69ad5fc1ec073bb9b07512bad9fdfba`](https://github.com/ZxillyFork/go-hmos/commit/5e65ea84d69ad5fc1ec073bb9b07512bad9fdfba).
+Its toolchain reports **`go1.27.5-hmos-devel`**, never the official Go version name.
+It uses its own `~/sdk/go1.27.5-hmos/` directory (or an isolated subdirectory
+under `GOHMOS_SDK_HOME`) and does not replace `go`, `go1.27.5`, or the existing
+versioned HMOS commands.
+
+Install and build the pinned source with:
+
+```sh
+go install github.com/ZxillyFork/go-hmos-installer/go1.27.5-hmos@latest
+go1.27.5-hmos download
+go1.27.5-hmos --version
+```
+
+The matching Linux/amd64 binary prerelease is
+[`go1.27.5-hmos.1`](https://github.com/ZxillyFork/go-hmos-build/releases/tag/go1.27.5-hmos.1).
+
 ## Go 1.27.4 versioned command
 
 The new, independently named **`go1.27.4-hmos`** launcher is pinned to source

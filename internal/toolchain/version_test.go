@@ -24,7 +24,7 @@ import (
 )
 
 var testVersion = Version{Name: "go1.27.2-hmos", Commit: "b637b8617624655906b737977f50de5280bf7f65", GOVersion: "go1.27.2-hmos-devel"}
-var candidateVersion = Version{Name: "go1.27.4-hmos", Commit: "81bad8b625b9c845961010ea2af776a3cb426b4a", GOVersion: "go1.27.4-hmos-devel"}
+var candidateVersion = Version{Name: "go1.27.5-hmos", Commit: "5e65ea84d69ad5fc1ec073bb9b07512bad9fdfba", GOVersion: "go1.27.5-hmos-devel"}
 
 func TestVersionHomes(t *testing.T) {
 	base := t.TempDir()
