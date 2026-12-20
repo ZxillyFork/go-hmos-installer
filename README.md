@@ -16,7 +16,7 @@ compatibility.
 ## Go 1.27.5 versioned command
 
 The new, independently named **`go1.27.5-hmos`** launcher is pinned to source
-[`5e65ea84d69ad5fc1ec073bb9b07512bad9fdfba`](https://github.com/ZxillyFork/go-hmos/commit/5e65ea84d69ad5fc1ec073bb9b07512bad9fdfba).
+[`843b1bf95be2feb536f5dd838117eda72fc22cf0`](https://github.com/ZxillyFork/go-hmos/commit/843b1bf95be2feb536f5dd838117eda72fc22cf0).
 Its toolchain reports **`go1.27.5-hmos-devel`**, never the official Go version name.
 It uses its own `~/sdk/go1.27.5-hmos/` directory (or an isolated subdirectory
 under `GOHMOS_SDK_HOME`) and does not replace `go`, `go1.27.5`, or the existing

@@ -11,7 +11,7 @@ import "github.com/ZxillyFork/go-hmos-installer/internal/toolchain"
 func main() {
 	toolchain.Main(toolchain.Version{
 		Name:      "go1.27.5-hmos",
-		Commit:    "5e65ea84d69ad5fc1ec073bb9b07512bad9fdfba",
+		Commit:    "843b1bf95be2feb536f5dd838117eda72fc22cf0",
 		GOVersion: "go1.27.5-hmos-devel",
 	})
 }
